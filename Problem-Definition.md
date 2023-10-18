@@ -4,7 +4,7 @@ Winding Machine
 ## 3.1 Question and answers
 |Sl no.| Questions | Answers | Objectives|Functions| Constraints|
 |----|----|----|----|----|----|
-1 |Material to be winded|
+1 |Material to be winded|yarn, wool, rope, wire|
 2|Budget|
 3|Automatic or manual|
 4|Time indicator|
