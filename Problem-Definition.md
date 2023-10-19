@@ -71,3 +71,10 @@ Winding Machine
 |4|on-off switch
 |5|safety
 ## problem definition version1.3
+
+
+1.3Design a winding machine which is automatic,portable and user friendly with good quality materials and also easy to use.  
+It should have an indicator which indicated the initiation and completion of the process.It should be able to wind materials.
+yarn,thread,rope,wire,etc and thickness of material between 5-10mm.It should be completed under the cost of 5000rs.It should  
+have separate section for store of material before and after winding. The maximum weight of the machine should be under 2kg   
+and size should be about 2ft*2ft*2ft.It should work for about 3 hours continuously and should have a ON/OFF switch. 
