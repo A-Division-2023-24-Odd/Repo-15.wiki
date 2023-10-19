@@ -20,3 +20,6 @@ Winding Machine
 14|number of hours can be worked continously|3 hours|||yes|
 15|on-off switch|yes||yes|
 16|safety|yes||yes|
+
+
+
