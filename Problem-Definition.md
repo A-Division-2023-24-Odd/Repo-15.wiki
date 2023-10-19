@@ -60,3 +60,14 @@ Winding Machine
 ## problem definition version1.2
 
 
+
+1.2 Design a winding machine which is automatic,portable and user friendly with good quality materials and also easy to use. 
+## 2.5 Establish Functions
+|s.no| functions
+|---|---|
+|1|time indicator 
+|2|storage
+|3| winding
+|4|on-off switch
+|5|safety
+## problem definition version1.3
