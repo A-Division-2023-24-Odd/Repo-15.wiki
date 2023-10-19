@@ -40,5 +40,23 @@ Winding Machine
 
 
 
+## Problem Definition version1.1
+
+1.1 Design a winding machine which is automatic,portable and user friendly with good quality materials and also easy to use.
+
+
+
+## 2.4 Identify Constraints
+|s.no| Constraints
+|---|---|
+|1| budget
+|2| thickness of material to be winded
+|3| movement
+|4|maximum weight of machine
+|5|size of machine
+|6|number of rounds
+|7|number of hours can be worked continously
+
+## problem definition version1.2
 
 
